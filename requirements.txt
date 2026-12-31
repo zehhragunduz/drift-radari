@@ -1,0 +1,10 @@
+# Python 3.13 ile test edilmiştir
+pandas==3.1.2          # tablolar
+duckdb==2.0.1          # veri ambarı ve SQL
+scikit-learn==1.9.1    # TF-IDF, modeller, metrikler
+scipy==1.18.1          # Jensen-Shannon ıraksaması, Spearman korelasyonu
+matplotlib==3.11.2     # grafikler
+joblib==1.6.0          # model dosyalarını kaydetme
+ipykernel==7.4.0       # notebook'ların sanal ortamla çalışması
+streamlit==1.68.0      # ürün demosu (app.py)
+altair==6.4.0          # demo grafikleri

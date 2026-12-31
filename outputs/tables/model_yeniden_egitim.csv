@@ -1,0 +1,5 @@
+senaryo,egitim_n,test_n,macro_f1,accuracy
+A) Eski veri (2014–2015),23249,5047,0.6371,0.7414
+"B) Yakın veri (2016–2018, aynı boyut)",23249,5047,0.7051,0.8187
+C) Yakın verinin tamamı (2016–2018),44589,5047,0.7246,0.8292
+D) Birikimli (2014–2018),67838,5047,0.7269,0.8324

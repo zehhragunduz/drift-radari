@@ -1,0 +1,14 @@
+column_name,column_type,aciklama
+article_id,BIGINT,Haber için üretilen tekil anahtar (tarih ve linke göre sıralı)
+link,VARCHAR,Haberin URL'si; tekrar tespitinde kullanıldı
+baslik,VARCHAR,"Haber başlığı (kırpılmış, boşsa NULL)"
+ozet,VARCHAR,"Kısa özet (kırpılmış, boşsa NULL)"
+ham_kategori,VARCHAR,Kaynaktaki orijinal kategori (42 değer)
+birlesik_kategori,VARCHAR,Eşleme tablosuyla birleştirilmiş kategori (32 değer)
+author_id,VARCHAR,"Yazar adının tuzlu SHA-256 özeti, ilk 16 karakter (maskeleme)"
+tarih,DATE,Yayın tarihi (DATE)
+yil,BIGINT,Yayın yılı
+donem,VARCHAR,"Analiz dönemi: 2012…2018 yıllık, 2019-2022 birleşik"
+ozet_bos,BOOLEAN,Özet boş mu (bayrak)
+yazar_bos,BOOLEAN,Yazar bilgisi boş mu (bayrak)
+dis_kaynak,BOOLEAN,Link başka siteden alıntı içeriğe mi işaret ediyor (bayrak)

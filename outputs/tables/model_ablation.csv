@@ -1,0 +1,4 @@
+deney,2016-2022,2019-2022
+Stopword korunmuş,0.6663,0.6488
+"Tam model (başlık+özet, stopword çıkarılmış)",0.6622,0.641
+Yalnız başlık,0.6188,0.5899

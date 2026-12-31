@@ -1,0 +1,34 @@
+no,grup,deney,model,egitim,test,metrik,deger
+1,Drift,Gürültü tabanı (2016 içinden iki örneklem),-,-,2016,JS,0.113
+2,Drift,Eğitim dönemine göre drift,-,2014–2015,2016,JS,0.273
+3,Drift,Eğitim dönemine göre drift,-,2014–2015,2017,JS,0.299
+4,Drift,Eğitim dönemine göre drift,-,2014–2015,2018,JS,0.391
+5,Drift,Eğitim dönemine göre drift,-,2014–2015,2019-2022,JS,0.408
+6,Drift,"Ablation: 2014 ile 2019–2022 arası drift, başlık+özet",-,-,2019-2022,JS,0.453
+7,Drift,"Ablation: 2014 ile 2019–2022 arası drift, yalnız başlık",-,-,2019-2022,JS,0.476
+8,Ana model,Eğitim dönemi içi validasyon,LR,2014–2015,2014–2015 (%10),macro-F1,0.753
+9,Ana model,Eğitim dönemi içi validasyon,SVC,2014–2015,2014–2015 (%10),macro-F1,0.754
+10,Kontrollü karşılaştırma,Bölme: rastgele,LR,2014–2022 rastgele,rastgele,macro-F1,0.748
+11,Kontrollü karşılaştırma,Bölme: zamansal (2016-2022),LR,2014–2015,2016–2022,macro-F1,0.662
+12,Kontrollü karşılaştırma,Bölme: rastgele,SVC,2014–2022 rastgele,rastgele,macro-F1,0.754
+13,Kontrollü karşılaştırma,Bölme: zamansal (2016-2022),SVC,2014–2015,2016–2022,macro-F1,0.668
+14,Ablation,Stopword korunmuş,LR,2014–2015,2016-2022,macro-F1,0.666
+15,Ablation,Stopword korunmuş,LR,2014–2015,2019-2022,macro-F1,0.649
+16,Ablation,"Tam model (başlık+özet, stopword çıkarılmış)",LR,2014–2015,2016-2022,macro-F1,0.662
+17,Ablation,"Tam model (başlık+özet, stopword çıkarılmış)",LR,2014–2015,2019-2022,macro-F1,0.641
+18,Ablation,Yalnız başlık,LR,2014–2015,2016-2022,macro-F1,0.619
+19,Ablation,Yalnız başlık,LR,2014–2015,2019-2022,macro-F1,0.59
+20,İyileştirme,Özellik: SVC kelime (1-2 gram),SVC,2014–2015,2019–2022,macro-F1,0.651
+21,İyileştirme,Özellik: SVC kelime + karakter (3-5 gram),SVC,2014–2015,2019–2022,macro-F1,0.657
+22,İyileştirme,Yeniden eğitim: A) Eski veri (2014–2015),LR,n = 23249,2019–2022,macro-F1,0.637
+23,İyileştirme,Yeniden eğitim: A) Eski veri (2014–2015),LR,n = 23249,2019–2022,accuracy,0.741
+24,İyileştirme,"Yeniden eğitim: B) Yakın veri (2016–2018, aynı boyut)",LR,n = 23249,2019–2022,macro-F1,0.705
+25,İyileştirme,"Yeniden eğitim: B) Yakın veri (2016–2018, aynı boyut)",LR,n = 23249,2019–2022,accuracy,0.819
+26,İyileştirme,Yeniden eğitim: C) Yakın verinin tamamı (2016–2018),LR,n = 44589,2019–2022,macro-F1,0.725
+27,İyileştirme,Yeniden eğitim: C) Yakın verinin tamamı (2016–2018),LR,n = 44589,2019–2022,accuracy,0.829
+28,İyileştirme,Yeniden eğitim: D) Birikimli (2014–2018),LR,n = 67838,2019–2022,macro-F1,0.727
+29,İyileştirme,Yeniden eğitim: D) Birikimli (2014–2018),LR,n = 67838,2019–2022,accuracy,0.832
+30,Araştırma sorusu,Yıllık drift ile macro-F1 (Spearman ρ),LR,2014–2015,2016–2022 (7 yıl),rho,-0.286
+31,Araştırma sorusu,Yıllık drift ile macro-F1 (p-değeri),LR,2014–2015,2016–2022 (7 yıl),p,0.535
+32,Araştırma sorusu,Yıllık drift ile macro-F1 (Spearman ρ),SVC,2014–2015,2016–2022 (7 yıl),rho,-0.214
+33,Araştırma sorusu,Yıllık drift ile macro-F1 (p-değeri),SVC,2014–2015,2016–2022 (7 yıl),p,0.645

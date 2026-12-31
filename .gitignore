@@ -1,0 +1,11 @@
+# Ham veri, veri ambari ve maskeleme tuzu paylasilmaz
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.duckdb
+*.zip
+tuz.txt
+.env
+# Buyuk ve yeniden uretilebilir
+outputs/tables/test_tahminleri.csv

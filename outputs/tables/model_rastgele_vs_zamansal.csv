@@ -1,0 +1,5 @@
+model,bolme,macro_f1
+LR,rastgele,0.7475
+LR,zamansal (2016-2022),0.6622
+SVC,rastgele,0.7538
+SVC,zamansal (2016-2022),0.6684

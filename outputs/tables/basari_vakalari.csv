@@ -1,0 +1,4 @@
+yil,kategori,tahmin_LR,guven,oov,tahmini_yapan_kelimeler,metin
+2021,POLITICS,POLITICS,0.995,0.308,"senate, biden, republicans, government",House Passes Government Funding As Senate Republicans Threaten Shutdown Over Vaccines Some conservatives are threatening a government shutdown over the Biden administration's pending COVID-19 vaccination and testing rules.
+2020,SPORTS,SPORTS,0.987,0.5,"mlb, players, league, games","MLB Commissioner Confident League Can Get Through Season, Playoffs Despite Coronavirus At least 18 Miami Marlins players have been infected along with three St. Louis Cardinals. More than a dozen games have been postponed."
+2020,ENTERTAINMENT,ENTERTAINMENT,0.98,0.417,"jenner, celebrity, kylie, kylie jenner","Kendall Jenner Threw A Packed Party During The Pandemic And Twitter Lost It Kylie Jenner, Scott Disick and The Weeknd were among the maskless celebrity attendees."

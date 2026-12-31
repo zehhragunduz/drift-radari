@@ -1,0 +1,3 @@
+model,macro_f1
+SVC kelime (1-2 gram),0.6507
+SVC kelime + karakter (3-5 gram),0.6568
